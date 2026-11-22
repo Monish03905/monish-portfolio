@@ -17,6 +17,8 @@ A single-page portfolio for Monish Ratan Seelam — B.Tech Artificial Intelligen
 Science at KL University (8.34 CGPA), building retrieval, computer vision and full-stack
 systems. Everything on this site runs in the browser: no server, no API keys, no tracking.
 
+**Live site:** [monishratan-portfolio.netlify.app](https://monishratan-portfolio.netlify.app)
+
 ## What's inside
 
 | Section | What it does |
